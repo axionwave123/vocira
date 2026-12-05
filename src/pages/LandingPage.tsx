@@ -147,9 +147,13 @@ export default function LandingPage() {
         background: 'white'
       }}>
         <div style={{
-          maxWidth: 900, margin: '0 auto',
-          display: 'flex', flexWrap: 'wrap', gap: 16, 20: undefined,
-          justifyContent: 'center', alignItems: 'center'
+          maxWidth: 900,
+          margin: '0 auto',
+          display: 'flex',
+          flexWrap: 'wrap',
+          gap: 16,
+          justifyContent: 'center',
+          alignItems: 'center'
         }}>
           {[
             { icon: Zap, label: 'Low-latency live captions' },
